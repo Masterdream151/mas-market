@@ -29,8 +29,10 @@ New York requires delivery orders to be prepaid through your own site, app or ph
 
 ## Put it online
 
-Use a host that connects to this repo, such as Cloudflare Pages or Netlify. Leave the build command empty and set the output folder to `/`. Check the host's rules on licensed cannabis first.
-Don't use GitHub Pages: its terms don't allow online stores.
+**Now, as a preview:** GitHub Pages, from the `main` branch, `/ (root)` folder.
+Address: https://masterdream151.github.io/mas-market/
+
+**Before taking orders:** move to another host, because GitHub Pages doesn't allow online stores. Pick one that connects to this repo (such as Cloudflare Pages or Netlify), leave the build command empty, set the output folder to `/`, and check its rules on licensed cannabis first.
 
 ## Before launch
 
@@ -40,4 +42,5 @@ Don't use GitHub Pages: its terms don't allow online stores.
 - [ ] Ma's photo and story in `index.html`
 - [ ] Online ordering link, or a phone line ready to take orders
 - [ ] Warnings and wording checked against 9 NYCRR Part 129 by a compliance person
+- [ ] Move off GitHub Pages and connect the domain
 - [ ] Remove `noindex` from `index.html`, set `live: true`, run `npm run check`
