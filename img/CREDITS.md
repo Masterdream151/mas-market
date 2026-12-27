@@ -19,3 +19,5 @@ They show the kind of product, not Ma's Market stock. Replace them with photos o
 | chocolate.jpg | https://unsplash.com/photos/uNi4M3sHqOo |
 | live-resin-sugar.jpg | https://unsplash.com/photos/NaHilgiqiI4 |
 | crumble.jpg | https://unsplash.com/photos/1ieS-iMjnAU |
+
+`storefront.jpg` was supplied by the store owner.

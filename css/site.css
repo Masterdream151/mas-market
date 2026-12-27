@@ -29,7 +29,7 @@ input,select{width:100%;min-height:48px;padding:0 14px;border:1px solid #6a5480;
 
 /* Header */
 .draft{background:var(--brass);color:#1d1206;text-align:center;font-size:14px;line-height:1.35;padding:8px 16px;max-width:none}
-header{position:sticky;top:0;z-index:20;background:#110a19f5;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;padding:8px max(16px,calc((100vw - 1200px)/2),4vw)}
+header{position:sticky;top:0;z-index:20;background:#110a19;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;padding:8px max(16px,calc((100vw - 1200px)/2),4vw)}
 header .logo{font-size:30px;color:#fff4df;text-decoration:none;margin-right:auto}
 nav{display:flex;gap:4px 26px}nav a{color:var(--ink);text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{color:var(--brass)}
 #bagBtn{min-height:44px;padding:0 18px}
@@ -37,12 +37,12 @@ nav{display:flex;gap:4px 26px}nav a{color:var(--ink);text-decoration:none;min-he
 
 /* Hero */
 #top{background:linear-gradient(#110a19,#25103c)}
-.hero{padding:clamp(28px,4vw,52px) max(16px,calc((100vw - 1200px)/2),4vw) 20px;display:grid;gap:18px 48px}
+.hero{padding:clamp(28px,4vw,52px) max(16px,calc((100vw - 1200px)/2),4vw);display:grid;gap:18px 48px;padding-bottom:0}
 .hero p{color:var(--soft);font-size:17px}
 #zipForm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;max-width:440px}
 #zipForm label{grid-column:1/-1;font-weight:600}#zipMsg{grid-column:1/-1;min-height:26px;font-size:16px;color:var(--brass)}
-@media(min-width:900px){.hero{grid-template-columns:1.25fr 1fr;align-items:end}}
-#scene{display:block;width:100%;height:clamp(330px,44vw,600px)}
+#shop{display:block;width:100vw;height:auto;margin:14px calc(50% - 50vw) 0}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:1fr auto;padding-bottom:clamp(28px,4vw,52px)}.hero>div{align-self:end}#shop{grid-column:2;grid-row:1/3;width:100%;margin:0;border-radius:14px;align-self:center}}
 
 /* Menu */
 #menu{background:var(--wall)}
